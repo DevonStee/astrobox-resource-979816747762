@@ -148,6 +148,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "TAROT ARCANA",
+        "description": "## What's new\n\n- Added **Xiaomi Smart Band 9**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n\n## Description\n\nTAROT ARCANA — Major Arcana tarot face, Tarot de Marseille\n\nUpdate: 0.0.4: the date moved to the top left, so it's no longer covered by the red dot at the top when there are unread messages\n\nUpdate: 0.0.2: added battery and date support\n\nUpdate: 0.0.1: fixed the time display logic based on feedback in the comments\n\nFour Marseille tarot cards stacked together, one card per digit, with all 22 Major Arcana used. From 6 a.m. to 6 p.m. they are day cards on cream paper; at night they switch to night cards on dark-blue paper with gold lines, and even the card backs change\n\nWhen you raise your wrist and the screen wakes, the four cards lie face down and turn over one by one, starting from the top card. When the minute changes, the cards that changed flip face down first, then turn over as new cards; at 6:00 and 18:00 the whole deck flips together to the other set. In AOD only four dark-gold digits remain\n\nUpdate: added a REDMI Watch 6 version, and swapped in a rebuilt Pro package\n\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, plus detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好\n\nPaid face resources will be updated later through the Afdian platform built into AstroBox"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
